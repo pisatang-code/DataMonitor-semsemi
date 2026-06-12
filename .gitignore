@@ -1,0 +1,14 @@
+# Visual Studio build output
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.aps
+ipch/
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
